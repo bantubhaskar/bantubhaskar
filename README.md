@@ -1,5 +1,15 @@
 # 💫 About Me:
-I am currently pursuing my B.Tech final year at Vidya Jyothi Institute of Technology. Alongside my studies, I am working as a Software Developer at Esetu Solutions, a startup company. At Esetu, I am currently involved in the development of a game application, and I have previously worked on website development projects.<br><br>I have completed multiple academic and practical projects, including an Outfit Suggestion System, Criminal Detection System, and Fire Detection System, primarily using machine learning and computer vision techniques. I have also developed a full-stack web application using HTML, CSS, JavaScript, PHP, SQL, and React, handling both frontend and backend development.<br><br>My technical skill set includes Python, C, C++, Java, JavaScript, React, and Flutter. In addition, I completed a 6-month Data Science internship at Rinex, where I worked extensively with Python on real-world datasets. As part of this experience, I completed two data analysis projects, focusing on data preprocessing, analysis, and result interpretation.<br><br>Overall, I have hands-on experience in software development, web technologies, data science, and machine learning, and I am continuously working on improving my technical and problem-solving skills.
+I am a Computer Science graduate (B.Tech, 2026) from Vidya Jyothi Institute of Technology, with over 1 year of combined full-time professional experience across software engineering and AI/ML development.
+
+I have 6 months of experience as a Software Engineer Intern at eSetu Solutions, where I contributed to application development, Flutter projects, and software delivery, including publishing applications on the Google Play Store. I also have 8 months of full-time experience in AI/ML Engineering at Dragonfly Test, working on practical AI solutions, Generative AI applications, AI agents, and translating client requirements into production-ready systems.
+
+My technical interests include Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Computer Vision, and full-stack software development. I enjoy building systems that solve real-world problems, from initial design and development to deployment.
+
+My technical skill set includes Python, Java, C/C++, JavaScript, React, Flutter, SQL, and MySQL, along with experience in REST APIs, backend development, and machine learning frameworks.
+
+I have also worked on projects involving Outfit Suggestion Systems, Criminal Detection Systems, Fire Detection Systems, and full-stack applications. Additionally, I completed a Data Science internship at Rinex, where I worked on data preprocessing, analysis, and real-world datasets.
+
+I am passionate about exploring emerging technologies, building practical solutions, and continuously improving my engineering skills through hands-on development and research.
 
 
 ## 🌐 Socials:
